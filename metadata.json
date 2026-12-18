@@ -1,0 +1,8 @@
+{
+  "name": "Remix Harbor Simple Bank",
+  "description": "A clear, all-ages personal account ledger powered by a native C backend for checking balances, depositing, withdrawing, and reviewing account summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
